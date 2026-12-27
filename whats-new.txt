@@ -1,3 +1,9 @@
+# 1.1.3.2
+New Menu Key | Right Shift opens Sky Tools instead of F8, you can change it in the controls
+Item Protection | Lock slots with L and items with Shift + L or pick your own key, so nothing gets sold or thrown away by accident
+Backpack Preview | Point at a backpack or ender chest page and see what is inside
+Bazaar Orders | Know when an order is filled or outbid, with a list of all your orders
+Shared Names | Others with Sky Tools can see your custom name if you turn it on
 # 1.1.3.1
 Chat Filter | Hide ability cooldown, Hyperion damage, sacks, stash and much more, each with its own switch or with your own words
 Sizes of Others | One size for all players or an own one for each name, down to 10%, just for you
