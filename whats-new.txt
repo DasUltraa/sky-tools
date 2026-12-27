@@ -1,0 +1,41 @@
+# 1.1.3.1
+Chat Filter | Hide ability cooldown, Hyperion damage, sacks, stash and much more, each with its own switch or with your own words
+Sizes of Others | One size for all players or an own one for each name, down to 10%, just for you
+Custom Names | Symbols, gradients, rainbow, fonts and animations for your name and the names of others
+# 1.1.3
+Party Commands | !kick with a part of the name, !pt, !ping, !tps, !quiz and a few for fun
+Player Size | Be as small or large as you like, others with Sky Tools see it too
+Pickobulus Preview | Own color, line width and fill, and much thinner from the start
+Accessibility | Size of the menu, letters, tiles and all displays
+# 1.1.2
+Dashboard | A page for your stats, ideas and problems; sign in with one click and no password
+# 1.1.1
+Rescue Mission | Sees your faction and rank by itself and leads you past the guards to the hostage
+Auto Join SkyBlock | Takes you to SkyBlock right after connecting
+Update Notice | A title in the game as soon as a new version is out
+# 1.1
+First Setup | Choose what you play and the right features turn on. Shift and F8 opens it again.
+Farming Tracker | Profit for every crop on its own, recognized by what you break
+Jacob's Contest | Reminder before it starts, your medal and where you will end up
+Mouse Lock | Keeps your view still while farming, put it on a key
+Slayer Helper | Your own boss with its phase, and warnings for all six slayers
+Skills | Experience per hour and the time until the next level
+Accessories | What you still miss, sorted by price for each Magical Power
+Bestiary | Kills until the next tier, live and as a list
+Fairy Souls | Every missing soul with a path to it
+HOTF Planner | Whispers and time for your next perks
+Chocolate Factory | The upgrade that pays off first, and a path to Hoppity's eggs
+Reminders | Booster Cookie, God Potion and full minions
+Chat | Copy with a right click, stack repeated messages, hide advertising
+What's New and Reports | This page, and a report for problems you can send on Discord
+Opening | The menu pops up softly instead of just being there
+# 1.0.3
+Mining Tracker | Changes by itself between gemstones, mithril, mineshafts and ghosts
+Commissions, HOTM Planner and Gemstone Prices | Three new pages for mining
+Best Gemstone Veins | Whole veins with a path to the best one
+Party Commands | Wait a moment and try again when the server says you are too fast
+# 1.0.2
+Slayer Tracker | Bosses, profit and time for every slayer, only while a quest is active
+# 1.0.1
+Shortcuts | Your own short commands
+Dropped Item Size | Items on the ground bigger or smaller
