@@ -1,3 +1,12 @@
+# 1.1.3.7
+Flares and Orbs | Shows which flare, power orb or lantern you have up and how long it lasts, also those of others if you like
+Chest Profit | What your dungeon chests brought in and what you paid for them; older chests come from your logs
+Carry Count in Party Chat | Tells your party after each boss how far the carry is, like Steve: 3/20
+Carry Price and Time | Enter the price per boss and what was paid; see what is still open and how long the rest takes
+!carry | Party members ask how far their carry is, part of the Party Commands
+Nukekubi Heads | Only the heads of your own boss are marked
+Scatha Count | Worms and Scathas stay counted after a restart
+No Boss Bar | Hides the bar at the top of the screen
 # 1.1.3.6
 Campfire Trial | Pick healing items and a health threshold; only uses items found in the hotbar at Ryan's fire
 Campfire Display | Shows the trial timer, health and missing healing items near the campfire
