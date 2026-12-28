@@ -1,3 +1,6 @@
+# 1.1.3.6
+Campfire Trial | Pick healing items and a health threshold; only uses items found in the hotbar at Ryan's fire
+Campfire Display | Shows the trial timer, health and missing healing items near the campfire
 # 1.1.3.5
 Ragnarock | A title with the Strength you got when the cast is through, also in your chat, and a title when it was cancelled
 # 1.1.3.4
