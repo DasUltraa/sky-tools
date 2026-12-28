@@ -1,3 +1,5 @@
+# 1.1.3.5
+Ragnarock | A title with the Strength you got when the cast is through, also in your chat, and a title when it was cancelled
 # 1.1.3.4
 Slayer Carries | Enter a name and a number: the boss of that player is marked and every kill counts up, with a log of all carries
 Wolf Pack | Shows which wolf to hit while the Packmaster hides in it, which ones not to kill, and the pups of the lower tiers
