@@ -1,3 +1,11 @@
+# 1.1.3.8
+Visitor Purchase Pace | Three speeds with a short, varying pause after each Bazaar menu loads; price and item checks still run before each click
+Greenhouse Helper | Explains the Greenhouse and all 40 mutations: pattern, soil, chance, time, effects and the way there
+Greenhouse Plan | Shows on the soil where the plants for your mutation belong, for one spot or a whole Greenhouse
+Plot Overview | All Garden plots next to your inventory; one click teleports you there
+Visitor Items | Click what a visitor wants and it opens on the Bazaar with the amount ready; right click takes it from your sacks
+Automatic Purchase | Buys visitor items with one click; off at first, because it can get you banned
+Garden Alerts | Visitors full, composter stopped, spray gone, pests ready and too many pests
 # 1.1.3.7
 Flares and Orbs | Shows which flare, power orb or lantern you have up and how long it lasts, also those of others if you like
 Chest Profit | What your dungeon chests brought in and what you paid for them; older chests come from your logs
