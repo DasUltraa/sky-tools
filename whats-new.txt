@@ -1,4 +1,5 @@
 # 1.2.2
+Jax Arrow Aim | Accounts for arrow drop and checks the curved path around obstacles before choosing a lamp
 Jax Countdown | Waits for GO and the target lamps before shooting; countdown lamp changes no longer count as hits
 Jax Target Practice | Slows down at the pressure plate with Speed and Jump Boost, waits for Jax's instructions and the server's Goal message before shooting
 Proxies | Add, test and choose SOCKS5, SOCKS4 and HTTP proxies in the start menu, without another mod
