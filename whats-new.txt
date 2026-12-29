@@ -1,11 +1,10 @@
-# 1.2.3
+# 1.2.2
 Jax Target Practice | Slows down at the pressure plate with Speed and Jump Boost, waits for Jax's instructions and the server's Goal message before shooting
 Proxies | Add, test and choose SOCKS5, SOCKS4 and HTTP proxies in the start menu, without another mod
 Proxy Safety | If a proxy fails the connection stops with a reason instead of going out directly
 Accounts | In-Game Account Switcher now looks like Sky Tools; switch the look off under Start Menu
 Start Menu | Your skin and proxy at the top, players and ping on Join Hypixel
 Continue | Also brings you back to the last server
-# 1.2.2
 Jax Pressure Plate | Walks the last steps to the center of the plate and retries if the approach stalls
 Jax Quest Line | Talk to Jax once; the helper walks to his pressure plate, shoots unlit lamps, returns to Jax and starts the next arrow unlock round
 Jax Targets | Shoots the unlit lamps first and checks the starting light state in later rounds; a missing plate or bow stops the sequence
