@@ -1,4 +1,7 @@
-# 1.3.2
+# 1.2
+Pathfinder Settings | Change path color, width, arrows, goal marker, visible distance and route search under Comfort
+GoTo Settings | Choose walking, Etherwarp or both, and adjust turning, look-ahead, drops and retry timing
+GoTo Recovery | Rechecks missing or blocked paths instead of stopping permanently
 Auto Terminals | Configurable first-click and next-click delays; waits for the menu to change before continuing
 Floor 7 Devices | Auto Simon Says, Arrow Align and shortbow aiming at the Arrow Device; each action waits for confirmation
 Auto Leap | Choose a player or class and a delay for the Spirit Leap menu
@@ -6,7 +9,6 @@ Auto Superboom | Uses hotbar Superboom on visible cracked dungeon walls
 Dungeon Mob ESP | Highlights starred clear mobs, with optional all-mob and through-wall display
 Dungeon Map | Can also show rooms identified from loaded blocks before the in-game map reveals them
 Dungeon Highlights | Optional markers for known doors, dropped keys and teammates
-# 1.1.3.9
 Dungeons | A category of its own; Kismets and Chest Profit moved there
 Run Display | Score, secrets, crypts, deaths, mimic and puzzles, with a notice at 270 and 300
 Mask and Phoenix Timers | How long you cannot die, and when Bonzo's Mask, Spirit Mask and Phoenix work again
