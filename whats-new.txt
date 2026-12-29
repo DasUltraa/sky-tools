@@ -1,3 +1,6 @@
+# 1.2.1
+Jax Target Practice | After talking to Jax, stand on the pressure plate with a hotbar bow to shoot the lit targets automatically
+Jax Controls | Adjust turn speed and the varied pause between shots under Combat; moving or pressing use stops the helper
 # 1.2
 Pathfinder Settings | Change path color, width, arrows, goal marker, visible distance and route search under Comfort
 GoTo Settings | Choose walking, Etherwarp or both, and adjust turning, look-ahead, drops and retry timing
