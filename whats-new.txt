@@ -1,4 +1,5 @@
 # 1.2.2
+Jax Last Target | Tries the upper and near edges of lamps and no longer abandons the round when the local arc check rejects the last one
 Jax II and III | Opening Jax's arrow shop can continue the remaining target practice rounds; stops after III
 Jax Arrow Aim | Accounts for arrow drop and checks the curved path around obstacles before choosing a lamp
 Jax Countdown | Waits for GO and the target lamps before shooting; countdown lamp changes no longer count as hits
