@@ -1,3 +1,6 @@
+# 1.2.3
+HUD Editor | Choose a category such as Dungeons, Farming or Mining to see and move only its displays
+HUD Editor Bar | Move the bar to the top or bottom when it covers a display
 # 1.2.2
 Jax III Pace | Quicker target changes and turns for the 12-second round; troublesome lamps are retried after the other targets
 Jax Last Target | Tries the upper and near edges of lamps and no longer abandons the round when the local arc check rejects the last one
