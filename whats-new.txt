@@ -1,4 +1,5 @@
 # 1.2.2
+Jax Pressure Plate | Walks the last steps to the center of the plate and retries if the approach stalls
 Jax Quest Line | Talk to Jax once; the helper walks to his pressure plate, shoots unlit lamps, returns to Jax and starts the next arrow unlock round
 Jax Targets | Shoots the unlit lamps first and checks the starting light state in later rounds; a missing plate or bow stops the sequence
 # 1.2.1
