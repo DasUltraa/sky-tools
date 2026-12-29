@@ -1,3 +1,6 @@
+# 1.2.2
+Jax Quest Line | Talk to Jax once; the helper walks to his pressure plate, shoots unlit lamps, returns to Jax and starts the next arrow unlock round
+Jax Targets | Confirms each hit when its lamp lights up; a missing plate, bow or next round stops the sequence
 # 1.2.1
 Jax Target Practice | After talking to Jax, stand on the pressure plate with a hotbar bow to shoot the lit targets automatically
 Jax Controls | Adjust turn speed and the varied pause between shots under Combat; moving or pressing use stops the helper
