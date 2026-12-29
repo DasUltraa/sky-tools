@@ -1,3 +1,7 @@
+# 1.2.3.1
+Greenhouse Plan | Keeps the selected empty spot fixed while crops are placed; reset the position in Greenhouse settings
+Visitor Instant Buy | Shared Buy Order tooltip text no longer interrupts a valid instant purchase
+Visitor Purchase | Shows the current item and lets you cancel an automatic purchase in Garden settings
 # 1.2.3
 HUD Editor | Choose a category such as Dungeons, Farming or Mining to see and move only its displays
 HUD Editor Bar | Move the bar to the top or bottom when it covers a display
