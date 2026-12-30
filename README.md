@@ -1,14 +1,18 @@
-# Sky Tools für Minecraft 26.3
+# SkyTools für Minecraft 26.3
 
-Hier liegen der Loader und die signierten Versionen von Sky Tools. Der Quellcode wird hier nicht veröffentlicht.
+Hier liegen die Loader und die signierten Versionen von SkyTools. Der Quellcode wird hier nicht veröffentlicht.
 
 ## Installation
 
 1. Minecraft 26.3 mit Fabric Loader und Fabric API installieren.
-2. Eine ältere `sky-tools-*.jar` aus dem `mods`-Ordner entfernen.
-3. [SkyTools-Loader.jar herunterladen](https://github.com/DasUltraa/sky-tools/raw/main/SkyTools-Loader.jar) und in `mods` legen.
-4. Minecraft starten. Der Loader lädt die aktuelle Sky-Tools-Version herunter und prüft Signatur und Prüfsumme.
+2. Alle älteren SkyTools-Dateien aus dem `mods`-Ordner entfernen, **auch die bisherige `SkyTools-Loader.jar`**. Sie bekommt keine Updates mehr.
+3. Genau einen Loader herunterladen und in `mods` legen:
+   - [SkyTools Full](https://github.com/DasUltraa/sky-tools/raw/main/SkyTools-Full-Loader.jar): alle Funktionen, auch automatische.
+   - [SkyTools Only Legit](https://github.com/DasUltraa/sky-tools/raw/main/SkyTools-Only-Legit-Loader.jar): ohne automatisches Klicken, Laufen und Zielen. Ob etwas nach den Regeln eines Servers erlaubt ist, wurde nicht geprüft.
+4. Minecraft starten. Der Loader lädt die aktuelle Version herunter und prüft Signatur und Prüfsumme.
 
-Bei späteren Updates genügt ein Neustart von Minecraft. Ist zusätzlich eine normale Sky-Tools-Jar im `mods`-Ordner, verwendet Minecraft diese und der Loader lädt kein Update.
+Einstellungen und Tasten der älteren Version übernimmt SkyTools Full beim ersten Start. Eine Kopie bleibt in `config/skytools-backups`.
 
-Wenn ein Download fehlschlägt, steht die Ursache in `minecraft/skytools-loader/loader.log`. Eine bereits geladene Version kann der Loader weiterverwenden.
+Bei späteren Updates genügt ein Neustart von Minecraft. Unter **General → Version and Channel** lässt sich zwischen Stable und Beta wählen.
+
+Wenn etwas nicht klappt, steht die Ursache in `loader.log` im Ordner `skytools-loader-full-stable` oder `skytools-loader-only-legit-stable` des Minecraft-Ordners.

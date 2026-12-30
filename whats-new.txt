@@ -1,3 +1,15 @@
+# 1.2.4
+SkyTools Full and Only Legit | Two editions with a loader each; the settings and keys of the older version are taken over at the first start
+Stable and Beta | Choose the channel under General, Version and Channel; it counts from the next start
+Data per Profile | Storage, trackers, sessions and plans belong to one account and one SkyBlock profile and no longer mix
+Old Data | If it is not clear which profile old data belongs to, switch to the right one and use /skytools olddata
+Prices | A missing price is shown as ? and never counts as 0 coins
+Dungeon Rooms | Ice Fill is no longer taken for Withermancer; unclear rooms stay unknown
+Terminals | Repeated or late messages no longer count twice, and nothing is shown as done before the game says so
+Visitors | The panel stays beside the menu in small windows and keeps cost and copper in view
+Displays | They stay inside the window at every size and GUI scale
+Keys | Menu and setup name the keys you have really set
+Dashboard | Own values for each SkyBlock profile, and answers of an earlier account or address are ignored
 # 1.2.3.1
 Greenhouse Plan | Keeps the selected empty spot fixed while crops are placed; reset the position in Greenhouse settings
 Visitor Instant Buy | Shared Buy Order tooltip text no longer interrupts a valid instant purchase
@@ -14,7 +26,7 @@ Jax Countdown | Waits for GO and the target lamps before shooting; countdown lam
 Jax Target Practice | Slows down at the pressure plate with Speed and Jump Boost, waits for Jax's instructions and the server's Goal message before shooting
 Proxies | Add, test and choose SOCKS5, SOCKS4 and HTTP proxies in the start menu, without another mod
 Proxy Safety | If a proxy fails the connection stops with a reason instead of going out directly
-Accounts | In-Game Account Switcher now looks like Sky Tools; switch the look off under Start Menu
+Accounts | In-Game Account Switcher now looks like SkyTools; switch the look off under Start Menu
 Start Menu | Your skin and proxy at the top, players and ping on Join Hypixel
 Continue | Also brings you back to the last server
 Jax Pressure Plate | Walks the last steps to the center of the plate and retries if the approach stalls
@@ -77,19 +89,19 @@ More Slayer Help | Green spot during Mania, time left on Blood Ichor, Fire Pilla
 Bazaar List | Your orders next to the open Bazaar, with the coins you get when all offers are sold
 Kismet Tracker | Every Kismet Feather you use by floor, with its worth in Bits and coins; older ones come from your logs
 # 1.1.3.2
-New Menu Key | Right Shift opens Sky Tools instead of F8, you can change it in the controls
+New Menu Key | Right Shift opens SkyTools instead of F8, you can change it in the controls
 Item Protection | Lock slots with L and items with Shift + L or pick your own key, so nothing gets sold or thrown away by accident
 Automatic Protection | Recombobulated, starred, gemmed and other upgraded items can protect themselves
 Backpack Preview | Point at a backpack or ender chest page and see what is inside
 Bazaar Orders | Know when an order is filled or outbid, with a list of all your orders
-Shared Names | Others with Sky Tools can see your custom name if you turn it on
+Shared Names | Others with SkyTools can see your custom name if you turn it on
 # 1.1.3.1
 Chat Filter | Hide ability cooldown, Hyperion damage, sacks, stash and much more, each with its own switch or with your own words
 Sizes of Others | One size for all players or an own one for each name, down to 10%, just for you
 Custom Names | Symbols, gradients, rainbow, fonts and animations for your name and the names of others
 # 1.1.3
 Party Commands | !kick with a part of the name, !pt, !ping, !tps, !quiz and a few for fun
-Player Size | Be as small or large as you like, others with Sky Tools see it too
+Player Size | Be as small or large as you like, others with SkyTools see it too
 Pickobulus Preview | Own color, line width and fill, and much thinner from the start
 Accessibility | Size of the menu, letters, tiles and all displays
 # 1.1.2
